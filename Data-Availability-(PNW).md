@@ -17,6 +17,34 @@ Annotated Clips
 | Roberts BANK    | JASCO     | 1095  | 210    |0     |0    |784   |311 |2015-09-23|2018-03-30|128   |
 | BerkleyCanyon   | ONC       | 405   | 938    |0     |0    |0     |405 |2013-05-20|2013-06-23|20    |
 | Boundary Pass   | SIMRES    | 151   | 17     |0     |0    |151   |0   |2022-03-27|2022-03-27|128   |
-| LimeKiln        | SMRU      | 1068  | 1350   |0     |0    |1026  |6   |2016-11-06|2021-07-28|250   |
+| LimeKiln        | SMRU C.   | 1068  | 1350   |0     |0    |1026  |6   |2016-11-06|2021-07-28|250   |
 | San Juan Island | OrcaSound | 532   | 0      |0     |0    |532   |0   |2017-09-27|2019-07-05|250 (I think)   |
 | Total           |           | 17126 | 140495 |6539  |996  |3423  |6168|          |         |       |
+
+
+## Description of each dataset
+
+# DFO-
+The exact location of the DFO datasets is not known at this time
+Contact: Harald Yerk?
+
+# JASCO
+Jasco has provided 3s clips that have been expertly annotated by Jen Walidchuck (and others). Data were collected from two locations, Boundary Pass (48.76078, -123.06794) and Roberts Bank (49.042645, -123.31744). The former represents a transit area and animals are (anecdotally) noted to swim by without any detections. The clips are the product of a two-layer detection and classification algorithm but were not annotated to ecotype. 
+
+Contacts: Jen Walidchuck, Bruce Martin(?)
+
+# ONC
+
+# SIMRES
+
+Contacts: Ruth Joy
+
+# SMRU Consulting
+The SMRU Consulting hydrophone is deployed in ~30m water off of the Lime Kiln lightouse on San Juan Island. Data are continuously recorded and validated by trained observers. 
+
+Contacts: Jason Wood, Krista Trounce (PMV, Funder)
+
+# ORCASound
+
+Contacts: Scott/Val Viers
+
