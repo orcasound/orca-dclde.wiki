@@ -26,7 +26,7 @@ _____________________________________________
 
 ## DFO-
 The exact location of the DFO datasets is not known at this time
-Contact: Harald Yurk?
+Contact: DFO - James Pilkington, [james.pilkington@dfo-mpo.gc.ca](mailto:james.pilkington@dfo-mpo.gc.ca) (or Harald Yurk, [harald.yurk@dfo-mpo.gc.ca](mailto:harald.yurk@dfo-mpo.gc.ca))
 
 ## JASCO
 JASCO has provided 3s clips that have been expertly annotated by Jen Walidchuck (and others). Data were collected from two locations, Boundary Pass (48.76078, -123.06794) and Roberts Bank (49.042645, -123.31744). The former represents a transit area and animals are (anecdotally) noted to swim by without any detections. The clips are the product of a two-layer detection and classification algorithm but were not annotated to ecotype. 
@@ -35,7 +35,7 @@ Contacts: Jen Walidchuck, Bruce Martin(?)
 
 ## ONC
 
-Contacts: Jasper Kanes
+Contacts: DFO - James Pilkington, [james.pilkington@dfo-mpo.gc.ca](mailto:james.pilkington@dfo-mpo.gc.ca) (or Harald Yurk, [harald.yurk@dfo-mpo.gc.ca](mailto:harald.yurk@dfo-mpo.gc.ca))
 
 ## SIMRES
 
