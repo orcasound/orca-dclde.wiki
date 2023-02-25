@@ -25,7 +25,7 @@ Annotated Clips
 _____________________________________________
 # Dataset Descriptions
 
-## DFO-
+## DFO
 The exact location of the DFO datasets is not known at this time
 Contact: DFO - James Pilkington, [james.pilkington@dfo-mpo.gc.ca](mailto:james.pilkington@dfo-mpo.gc.ca) (or Harald Yurk, [harald.yurk@dfo-mpo.gc.ca](mailto:harald.yurk@dfo-mpo.gc.ca))
 
