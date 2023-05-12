@@ -1,5 +1,5 @@
 ## Overview of Existing Annotations
-This page outlines the existing annotated data that would be of sufficient quality to build/test/train detection and classification algorithms for killer whales. 
+This page outlines the existing annotated data from the HALLO project that would be of sufficient quality to build/test/train detection and classification algorithms for killer whales. 
 
 Cliffs notes: 
 8 locations with some replication (e.g. two hydrophones near Lime Kiln, and need to follow up on the Boundary Pass locations (it's a big pass)
