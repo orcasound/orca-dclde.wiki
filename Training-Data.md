@@ -35,7 +35,7 @@ Annotation Location: Private repository under [HALLO](https://github.com/coastal
 ## JASCO
 JASCO has provided 3s clips that have been expertly annotated by Jen Walidchuck (and others). Data were collected from two locations, Boundary Pass (48.76078, -123.06794) and Roberts Bank (49.042645, -123.31744). The former represents a transit area and animals are (anecdotally) noted to swim by without any detections. The clips are the product of a two-layer detection and classification algorithm but were not annotated to ecotype. 
 
-Contacts: Jen Walidchuck, Bruce Martin(?)
+Contacts: Jen Walidchuck, David Hannay
 
 Data Location:
 Annotation Location: Private repository under [HALLO](https://github.com/coastal-science/HALLO-annotation) data project.
