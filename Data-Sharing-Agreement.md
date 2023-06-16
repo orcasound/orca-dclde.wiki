@@ -1,11 +1,6 @@
+# DCLDE 2026 Data Sharing Agreementt
+
 The following Data Sharing Agreement/ Memorandum of Understanding has been sent to data contributors. 
-
-HALLO
-Data Sharing Agreement DCLDE 2026
-
-Page 1 of 3
-
-# DCLDE 2026 Data Sharing Agreement
 
 ## Purpose of Agreement
 The purpose of the data sharing agreement is to ensure proper coordination, attribution, and
@@ -51,3 +46,11 @@ Signatures
 ## License
 TBD. Data should be licensed under open source and permissive (e.g. MIT). Acknowledgment of data contributors is requested. 
 https://en.wikipedia.org/wiki/Open-source_license
+
+## Contributor Status
+* OrcaSound - agreed in principal
+* JASCO - agreed in principal
+* SMRU Consulting - agreed in principal
+* SIMRES
+* DFO
+*
