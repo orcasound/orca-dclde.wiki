@@ -26,11 +26,16 @@ _____________________________________________
 # Dataset Descriptions
 
 ## DFO
-The exact location of the DFO datasets is not known at this time
+The exact geographic location of the DFO hydrophones is protected. A copy of the dataset is stored on Ceadar. Kaitlin has accessed annotations and cleaned them up as well. 
+
 Contact: DFO - James Pilkington, [james.pilkington@dfo-mpo.gc.ca](mailto:james.pilkington@dfo-mpo.gc.ca) (or Harald Yurk, [harald.yurk@dfo-mpo.gc.ca](mailto:harald.yurk@dfo-mpo.gc.ca))
 
 Data Location:
 Annotation Location: Private repository under [HALLO](https://github.com/coastal-science/HALLO-annotation) data project.
+
+Methodology:
+
+PAMGUARD whistle and moan detector was used to detect killer whales (NRKWs, Bigg's, SRKWs) and humpback signals. Each detection contour was validated by DFO staff. Thus, the audio data 
 
 ## JASCO
 JASCO has provided 3s clips that have been expertly annotated by Jen Walidchuck (and others). Data were collected from two locations, Boundary Pass (48.76078, -123.06794) and Roberts Bank (49.042645, -123.31744). The former represents a transit area and animals are (anecdotally) noted to swim by without any detections. The clips are the product of a two-layer detection and classification algorithm but were not annotated to ecotype. 
