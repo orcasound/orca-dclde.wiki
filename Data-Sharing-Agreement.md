@@ -1,4 +1,4 @@
-# DCLDE 2026 Data Sharing Agreementt
+# DCLDE 2026 Data Sharing Agreement
 
 The following Data Sharing Agreement/ Memorandum of Understanding has been sent to data contributors. 
 
